@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شعور مشوش - المجلة الحزينة</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dark-mode-toggle" onclick="toggleDarkMode()">🌙</div>
+    <div class="user-status" id="userStatus"></div>
+
+    <header>
+        <h1>شـعـور مـشـوش</h1>
+        <p>مجلة الحروف المكسورة والليالي الباردة</p>
+        <p style="font-size:0.7rem;">Engineered & Powered by Edward Elric | رئيس التحرير</p>
+    </header>
+
+    <nav id="mainNav"></nav>
+
+    <div class="sad-slider">
+        <div class="slider-text">
+            <span>💧 "الذاكرة مؤلمة حين تكون كل ما تبقى" 💧</span>
+            <span>🌧️ "أبكي وحدي كي لا يراني أحد" 🌧️</span>
+            <span>🕯️ "في حضرة الصمت، نسمع صوت الحزن" 🕯️</span>
+        </div>
+    </div>
+
+    <div class="stats-bar" id="statsBar">
+        <div class="stat"><span class="stat-num" id="statArticles">0</span><div class="stat-label">مقالات</div></div>
+        <div class="stat"><span class="stat-num" id="statUsers">0</span><div class="stat-label">أعضاء</div></div>
+        <div class="stat"><span class="stat-num" id="statSympathy">0</span><div class="stat-label">💔 تعاطف</div></div>
+    </div>
+
+    <main id="mainContent">
+        <div id="pageContent"></div>
+    </main>
+
+    <div class="finale">
+        <h3>في النهاية...</h3>
+        <p>كل الكلمات لا تردّ ما فات، لكنها تعلّمنا كيف نحمل الجراح.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
